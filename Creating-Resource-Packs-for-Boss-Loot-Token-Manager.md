@@ -1,0 +1,35 @@
+To add your own assets to Boss Loot Token Manager (BLTM), you only need few things:
+
+## 1. Define the resources Object in your module
+This object should contain your token definitions using any structure you like.
+Example (resources.js):
+```js
+const resources = {
+  undead: {
+    skeleton1: {
+      color1: {
+        static: 'modules/your-module-name/artwork/skeleton-1-static.webp',
+        animated: 'modules/your-module-name/artwork/skeleton-1-animated.webm',
+      },
+    },
+  },
+};
+```
+
+## 2. Register the Pack with BLTM
+In your module.js, register the resource pack using the bltm.ready hook:
+```js
+
+Hooks.once('bltm.ready', () => {
+  Hooks.call('bltm.register.pack', resources, 'my-pack-id');
+});
+```
+ - my-pack-id must be a unique string, used as the ID of your pack inside BLTM.
+ - The hook must be called after Foundry is ready.
+
+## 3. Verify Integration
+If all the steps were followed correctly, then when you activate your module you should be able to see it in the BLTM interface.
+To view your assets:
+
+ - Open Boss Loot Token Manager in Foundry.
+ - Use the search box with my-pack-id* to filter and display your assets.
