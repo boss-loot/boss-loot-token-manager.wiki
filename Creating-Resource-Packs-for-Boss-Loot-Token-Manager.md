@@ -32,4 +32,4 @@ If all the steps were followed correctly, then when you activate your module you
 To view your assets:
 
  - Open Boss Loot Token Manager in Foundry.
- - Use the search box with my-pack-id* to filter and display your assets.
+ - Use the search box with `my-pack-id*` to filter and display your assets.
