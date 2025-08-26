@@ -27,6 +27,15 @@ Hooks.once('bltm.ready', () => {
  - my-pack-id must be a unique string, used as the ID of your pack inside BLTM.
  - The hook must be called after Foundry is ready.
 
+Here are some example values used by **Boss Loot** for **my-pack-id**:
+
+| Pack ID | Description                 |
+|---------|-----------------------------|
+| td00    | Top Down Tokens Pack 00     |
+| td01    | Top Down Tokens Pack 01     |
+| pt01    | Portrait Tokens Pack 01     |
+| blcp    | Boss Loot Collection Premium |
+
 ## 3. Verify Integration
 If all the steps were followed correctly, then when you activate your module you should be able to see it in the BLTM interface.
 To view your assets:
