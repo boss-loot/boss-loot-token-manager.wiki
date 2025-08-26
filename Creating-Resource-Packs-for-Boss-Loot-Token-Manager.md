@@ -27,7 +27,7 @@ Hooks.once('bltm.ready', () => {
  - my-pack-id must be a unique string, used as the ID of your pack inside BLTM.
  - The hook must be called after Foundry is ready.
 
-Here are some example values used by **Boss Loot** for **my-pack-id**:
+Here are some examples used by **Boss Loot Token Packs**:
 
 | Pack ID | Description                 |
 |---------|-----------------------------|
