@@ -21,11 +21,14 @@ In your module.js, register the resource pack using the bltm.ready hook:
 ```js
 
 Hooks.once('bltm.ready', () => {
-  Hooks.call('bltm.register.pack', resources, 'my-pack-id');
+  Hooks.call('bltm.register.pack', resources, 'my-pack-id', 0);
 });
 ```
  - my-pack-id must be a unique string, used as the ID of your pack inside BLTM.
  - The hook must be called after Foundry is ready.
+ - The optional 4th argument (integer) is the pack priority (default 0), used when checking for duplicate assets. Higher numbers take precedence. If you’re unsure, just leave it at 0.
+   - Example: if both Pack A (priority 5) and Pack B (priority 10) contain the same file, Pack B’s asset will be used.
+   - If duplicate check is disabled (module settings), priority is ignored.
 
 Here are some examples used by **Boss Loot Token Packs**:
 
